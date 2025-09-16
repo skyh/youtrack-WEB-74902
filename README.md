@@ -1,0 +1,5 @@
+# Installation
+
+```shell
+pnpm install
+```

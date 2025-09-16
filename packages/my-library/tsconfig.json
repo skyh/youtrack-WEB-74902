@@ -1,0 +1,11 @@
+{
+  "extends": "my-config/tsconfig",
+  "compilerOptions": {
+    "rootDir": "./lib",
+    "moduleResolution": "bundler",
+    "target": "es6",
+    "module": "es6",
+    "declaration": true,
+    "declarationDir": "./dist"
+  }
+}

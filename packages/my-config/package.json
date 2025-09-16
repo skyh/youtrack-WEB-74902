@@ -1,0 +1,7 @@
+{
+  "name": "my-config",
+  "type": "module",
+  "exports": {
+    "./tsconfig": "./config/tsconfig.json"
+  }
+}

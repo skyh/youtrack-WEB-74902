@@ -1,0 +1,23 @@
+{
+  "name": "my-library",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./dist/library.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "postinstall": "$npm_execpath run build",
+    "build": "webpack build --mode=production",
+    "prebuild": "rm -rf dist"
+  },
+  "devDependencies": {
+    "my-config": "workspace:*",
+    "@types/node": "^24.4.0",
+    "webpack": "^5.101.3",
+    "webpack-cli": "^6.0.1",
+    "typescript": "^5.9.2",
+    "ts-loader": "^9.5.4"
+  }
+}
